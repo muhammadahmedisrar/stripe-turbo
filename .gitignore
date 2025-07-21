@@ -1,0 +1,84 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Rails specific
+/log/*
+/tmp/*
+/db/*.sqlite3
+/db/*.sqlite3-journal
+/public/assets
+/public/packs
+/public/packs-test
+/public/uploads
+.byebug_history
+
+# Ignore master key for Rails 5+
+/config/master.key
+
+# Ignore credentials file for Rails 6+
+/config/credentials.yml.enc
+
+# Ignore dotenv environment variable files
+.env
+.env.*
+
+# Ignore coverage reports
+/coverage/
+
+# Ignore bundler config.
+/.bundle
+
+# Ignore gems
+/vendor/bundle
+
+# Ignore spring files.
+/tmp/pids/
+
+# Rails ActiveStorage
+/storage/
+
+# Rails 7+ asset builds
+/public/builds
+
+# Rails temp files
+/tmp/cache/
+/tmp/storage/
+/tmp/sockets/
+
+# Brakeman output
+brakeman-output.json
+
+# Rubocop cache
+.rubocop-https---*
+
+# Pry history
+.pry_history
+
+# Solargraph
+.solargraph.yml
+
+# YARD documentation
+.yardoc
+.yardopts
+
+# Kamal deployment config
+.kamal/
+
+# Yarn v2+ (Berry)
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions

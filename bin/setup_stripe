@@ -1,0 +1,41 @@
+#!/usr/bin/env bash
+
+echo "🚀 Stripe Demo App Setup"
+echo "========================"
+echo ""
+
+# Check if .env file exists
+if [ ! -f .env ]; then
+  echo "📝 Creating .env file..."
+  cat > .env << EOF
+# Stripe Configuration
+# Get these from your Stripe Dashboard: https://dashboard.stripe.com/apikeys
+STRIPE_SECRET_KEY=sk_test_your_secret_key_here
+STRIPE_PUBLISHABLE_KEY=pk_test_your_publishable_key_here
+
+# Stripe Webhook Secret
+# Get this from running: stripe listen --forward-to localhost:3000/stripe/webhooks
+STRIPE_WEBHOOK_SECRET=whsec_your_webhook_secret_here
+
+# Database Configuration
+DATABASE_URL=postgresql://localhost/stripe_demo_app_development
+
+# Rails Configuration
+RAILS_ENV=development
+EOF
+  echo "✅ Created .env file"
+else
+  echo "✅ .env file already exists"
+fi
+
+echo ""
+echo "📋 Next Steps:"
+echo "1. Get your Stripe test keys from: https://dashboard.stripe.com/apikeys"
+echo "2. Update the .env file with your actual keys"
+echo "3. Install Stripe CLI: brew install stripe/stripe-cli/stripe"
+echo "4. Login to Stripe: stripe login"
+echo "5. Start webhook forwarding: stripe listen --forward-to localhost:3000/stripe/webhooks"
+echo "6. Run: rails stripe:setup (after setting up keys)"
+echo "7. Start the app: bin/dev"
+echo ""
+echo "🎉 Happy coding!" 
